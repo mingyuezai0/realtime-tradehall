@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "tradehall",
+  "version": "${version}",
+  "name": "实时交易行",
+  "description": "按 H 键打开的原版风格实时交易行：浏览其他玩家上架的物品，用信用点、绿宝石、下界合金锭、钻石、黄金五种货币标价买卖。",
+  "authors": [
+    "DSH"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/tradehall/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.realtime.tradehall.TradeHall"
+    ],
+    "client": [
+      "com.realtime.tradehall.client.TradeHallClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

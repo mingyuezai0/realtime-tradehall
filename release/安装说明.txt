@@ -1,0 +1,47 @@
+实时交易行 · 安装说明
+=====================
+
+适用版本：Minecraft 1.20.1 + Fabric Loader 0.16.14 + Fabric API 0.92.2+1.20.1
+
+一、安装（通过 PCL2）
+---------------------
+1. 打开 PCL2，确认已安装「1.20.1 + Fabric」版本。
+   本项目已在你机器上装好，版本目录名为：
+       D:\Game\pcl2\.minecraft\versions\fabric-loader-0.16.14-1.20.1
+2. 把本文件夹 mods\ 下的两个 jar 一起复制到上面那个版本的 mods 目录：
+       realtime-tradehall-1.0.0.jar      ← 本模组
+       fabric-api-0.92.2+1.20.1.jar      ← Fabric API（必需）
+   即最终形如：
+       ...\fabric-loader-0.16.14-1.20.1\mods\realtime-tradehall-1.0.0.jar
+       ...\fabric-loader-0.16.14-1.20.1\mods\fabric-api-0.92.2+1.20.1.jar
+3. 在 PCL2 里选择该 Fabric 版本，启动游戏。
+4. 进入世界后按 H 打开交易行。
+
+二、多人游戏
+------------
+服务端也要装同一个 jar 和 Fabric API（放进服务端 mods 目录）。
+客户端与服务端必须用同一个版本的 jar，否则连不上。
+
+三、常用命令
+------------
+/tradehall balance                    查看钱包余额
+/tradehall listings                   列出全部挂单（带序号）
+/tradehall sell <货币> <单价>          把主手物品按单价上架
+/tradehall buy <序号>                 购买第 N 条挂单
+/tradehall cancel <序号>              下架自己第 N 条挂单
+/tradehall give <货币> <数量>          发放货币实物（需权限 2）
+/tradehall reload                     重新载入市场数据（需权限 2）
+
+货币 id：credit / emerald / netherite / diamond / gold
+（信用点 / 绿宝石 / 下界合金锭 / 钻石 / 黄金）
+
+四、要点
+--------
+· 五种货币之间没有兑换比例，且每种货币本身也能作为商品上架。
+· 出售某种货币时不能用同种货币结算，必须换一种。
+· 每人最多同时挂单 20 条。
+· 钱包存取：每次 ≥32 个收 1 个金锭手续费，<32 个免费。
+· 信用点可以在创造模式物品栏的「原材料」页找到，也可用 /give 获得。
+· 数据保存在存档目录下的 tradehall\market.dat。
+
+详细文档见上一级目录的 README.md。

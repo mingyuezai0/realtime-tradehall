@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!build/libs/
+
+# 构建/运行产物
+*.log
+run/
+remappedSrc/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+.vscode/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 本地临时
+*.tmp
+*.bak

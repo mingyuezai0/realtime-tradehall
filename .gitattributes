@@ -1,0 +1,7 @@
+# 统一换行，避免 Windows/Linux 混杂
+* text=auto
+
+# 二进制：不要做任何文本转换
+*.jar binary
+*.png binary
+*.zip binary
