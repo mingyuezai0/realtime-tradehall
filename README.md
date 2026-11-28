@@ -2,6 +2,10 @@
 
 一个给 Minecraft **1.20.1 Fabric** 用的原版风格交易行：玩家按 **H** 打开界面，浏览、上架、购买其他玩家挂出的物品，用五种货币中的任意一种标价。
 
+> **下载**：[GitHub Releases](https://github.com/mingyuezai0/realtime-tradehall/releases/latest) · **源码**：[github.com/mingyuezai0/realtime-tradehall](https://github.com/mingyuezai0/realtime-tradehall)
+>
+> 仓库 `release/mods/` 里也放了可直接使用的 jar（含 Fabric API）。
+
 | 项目 | 值 |
 | --- | --- |
 | 模组名 | 实时交易行（Real-Time Trade Hall） |
